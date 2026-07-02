@@ -5,272 +5,56 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Janet's Math Camp Sample Quizzes</title>
   <style>
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      margin: 0;
-      min-height: 100vh;
-      background: #f7f4ef;
-      color: #1f2933;
-      font-family: Arial, Helvetica, sans-serif;
-      line-height: 1.5;
-    }
-
-    main {
-      width: min(760px, calc(100% - 32px));
-      margin: 0 auto;
-      padding: 48px 0;
-    }
-
-    nav {
-      margin-bottom: 28px;
-    }
-
-    nav a {
-      color: #253746;
-      font-size: 16px;
-      font-weight: 700;
-      text-decoration: none;
-    }
-
-    nav a:hover,
-    nav a:focus-visible {
-      text-decoration: underline;
-    }
-
-    header {
-      margin-bottom: 28px;
-    }
-
-    h1 {
-      margin: 0 0 8px;
-      font-size: clamp(32px, 7vw, 56px);
-      line-height: 1.05;
-      font-weight: 700;
-      letter-spacing: 0;
-    }
-
-    p {
-      margin: 0;
-      max-width: 58ch;
-      font-size: 18px;
-    }
-
-    .quiz-list {
-      display: grid;
-      gap: 12px;
-      margin: 0;
-      padding: 0;
-      list-style: none;
-    }
-
-    .quiz-link {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      min-height: 72px;
-      padding: 18px 20px;
-      border: 2px solid #253746;
-      border-radius: 8px;
-      background: #fff;
-      color: #13212b;
-      text-decoration: none;
-      font-size: 24px;
-      font-weight: 700;
-    }
-
-    .quiz-link:hover,
-    .quiz-link:focus-visible {
-      background: #e8f3f1;
-      outline: 3px solid #d38746;
-      outline-offset: 3px;
-    }
-
-    .meta {
-      color: #52606d;
-      font-size: 16px;
-      font-weight: 400;
-      white-space: nowrap;
-    }
-
-    @media (max-width: 520px) {
-      main {
-        padding-top: 32px;
-      }
-
-      .quiz-link {
-        align-items: flex-start;
-        flex-direction: column;
-        gap: 4px;
-      }
-    }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; background: #f7f4ef; color: #1f2933; font-family: Arial, Helvetica, sans-serif; line-height: 1.5; }
+    main { width: min(760px, calc(100% - 32px)); margin: 0 auto; padding: 48px 0; }
+    nav { margin-bottom: 28px; }
+    nav a { color: #253746; font-size: 16px; font-weight: 700; text-decoration: none; }
+    nav a:hover, nav a:focus-visible { text-decoration: underline; }
+    header { margin-bottom: 28px; }
+    h1 { margin: 0 0 8px; font-size: clamp(32px, 7vw, 56px); line-height: 1.05; font-weight: 700; letter-spacing: 0; }
+    p { margin: 0; max-width: 58ch; font-size: 18px; }
+    .quiz-list { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
+    .quiz-link { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 72px; padding: 18px 20px; border: 2px solid #253746; border-radius: 8px; background: #fff; color: #13212b; text-decoration: none; font-size: 24px; font-weight: 700; }
+    .quiz-link:hover, .quiz-link:focus-visible { background: #e8f3f1; outline: 3px solid #d38746; outline-offset: 3px; }
+    .meta { color: #52606d; font-size: 16px; font-weight: 400; white-space: nowrap; }
+    @media (max-width: 520px) { main { padding-top: 32px; } .quiz-link { align-items: flex-start; flex-direction: column; gap: 4px; } }
   </style>
 </head>
 <body>
   <main>
-    <nav>
-      <a href="../">Back to Janet's Math Camp</a>
-    </nav>
-
+    <nav><a href="../">Back to Janet's Math Camp</a></nav>
     <header>
       <h1>Sample Quizzes</h1>
       <p>Open a sample quiz, then use your browser's print button to make classroom copies.</p>
     </header>
-
     <ul class="quiz-list" aria-label="Sample quizzes">
-      <li>
-        <a class="quiz-link" href="plus-6-quiz.html">
-          <span>Plus 6</span>
-          <span class="meta">Sample quiz</span>
-        </a>
-      </li>
-      <li>
-        <a class="quiz-link" href="plus-7-quiz.html">
-          <span>Plus 7</span>
-          <span class="meta">Sample quiz</span>
-        </a>
-      </li>
-      <li>
-        <a class="quiz-link" href="plus-8-quiz.html">
-          <span>Plus 8</span>
-          <span class="meta">Sample quiz</span>
-        </a>
-      </li>
-      <li>
-        <a class="quiz-link" href="plus-9-quiz.html">
-          <span>Plus 9</span>
-          <span class="meta">Sample quiz</span>
-        </a>
-      </li>
-      <li>
-        <a class="quiz-link" href="make-10-quiz.html">
-          <span>Make 10</span>
-          <span class="meta">Sample quiz</span>
-        </a>
-      </li>
-      <li>
-        <a class="quiz-link" href="make-20-quiz.html">
-          <span>Make 20</span>
-          <span class="meta">Sample quiz</span>
-        </a>
-      </li>
-      <li>
-        <a class="quiz-link" href="make-50-quiz.html">
-          <span>Make 50</span>
-          <span class="meta">Sample quiz</span>
-        </a>
-      </li>
-      <li>
-        <a class="quiz-link" href="bridge-10-quiz.html">
-          <span>Bridge 10</span>
-          <span class="meta">Sample quiz</span>
-        </a>
-      </li>
-      <li>
-        <a class="quiz-link" href="bridge-10-dd-quiz.html">
-          <span>Bridge 10 DD</span>
-          <span class="meta">Sample quiz</span>
-        </a>
-      </li>
-      <li>
-        <a class="quiz-link" href="addition-grandmaster-quiz.html">
-          <span>Addition Grandmaster</span>
-          <span class="meta">Sample quiz</span>
-        </a>
-      </li>
-      <li>
-        <a class="quiz-link" href="multiply-2-5-quiz.html">
-          <span>Multiply 2-5</span>
-          <span class="meta">Sample quiz</span>
-        </a>
-      </li>
-      <li>
-        <a class="quiz-link" href="multiply-6-8-quiz.html">
-          <span>Multiply 6-8</span>
-          <span class="meta">Sample quiz</span>
-        </a>
-      </li>
-      <li>
-        <a class="quiz-link" href="multiply-9-12-quiz.html">
-          <span>Multiply 9-12</span>
-          <span class="meta">Sample quiz</span>
-        </a>
-      </li>
-      <li>
-        <a class="quiz-link" href="multiply-grandmaster-quiz.html">
-          <span>Multiply Grandmaster</span>
-          <span class="meta">Sample quiz</span>
-        </a>
-      </li>
-      <li>
-        <a class="quiz-link" href="times-2-quiz.html">
-          <span>Times 2</span>
-          <span class="meta">Sample quiz</span>
-        </a>
-      </li>
-      <li>
-        <a class="quiz-link" href="times-3-quiz.html">
-          <span>Times 3</span>
-          <span class="meta">Sample quiz</span>
-        </a>
-      </li>
-      <li>
-        <a class="quiz-link" href="times-4-quiz.html">
-          <span>Times 4</span>
-          <span class="meta">Sample quiz</span>
-        </a>
-      </li>
-      <li>
-        <a class="quiz-link" href="times-5-quiz.html">
-          <span>Times 5</span>
-          <span class="meta">Sample quiz</span>
-        </a>
-      </li>
-      <li>
-        <a class="quiz-link" href="times-6-quiz.html">
-          <span>Times 6</span>
-          <span class="meta">Sample quiz</span>
-        </a>
-      </li>
-      <li>
-        <a class="quiz-link" href="times-7-quiz.html">
-          <span>Times 7</span>
-          <span class="meta">Sample quiz</span>
-        </a>
-      </li>
-      <li>
-        <a class="quiz-link" href="times-8-quiz.html">
-          <span>Times 8</span>
-          <span class="meta">Sample quiz</span>
-        </a>
-      </li>
-      <li>
-        <a class="quiz-link" href="times-9-quiz.html">
-          <span>Times 9</span>
-          <span class="meta">Sample quiz</span>
-        </a>
-      </li>
-      <li>
-        <a class="quiz-link" href="times-10-quiz.html">
-          <span>Times 10</span>
-          <span class="meta">Sample quiz</span>
-        </a>
-      </li>
-      <li>
-        <a class="quiz-link" href="times-11-quiz.html">
-          <span>Times 11</span>
-          <span class="meta">Sample quiz</span>
-        </a>
-      </li>
-      <li>
-        <a class="quiz-link" href="times-12-quiz.html">
-          <span>Times 12</span>
-          <span class="meta">Sample quiz</span>
-        </a>
-      </li>
+      <li><a class="quiz-link" href="plus-6-quiz.html"><span>Plus 6</span><span class="meta">Sample quiz</span></a></li>
+      <li><a class="quiz-link" href="plus-7-quiz.html"><span>Plus 7</span><span class="meta">Sample quiz</span></a></li>
+      <li><a class="quiz-link" href="plus-8-quiz.html"><span>Plus 8</span><span class="meta">Sample quiz</span></a></li>
+      <li><a class="quiz-link" href="plus-9-quiz.html"><span>Plus 9</span><span class="meta">Sample quiz</span></a></li>
+      <li><a class="quiz-link" href="doubles-quiz.html"><span>Doubles</span><span class="meta">Sample quiz</span></a></li>
+      <li><a class="quiz-link" href="make-10-quiz.html"><span>Make 10</span><span class="meta">Sample quiz</span></a></li>
+      <li><a class="quiz-link" href="make-20-quiz.html"><span>Make 20</span><span class="meta">Sample quiz</span></a></li>
+      <li><a class="quiz-link" href="make-50-quiz.html"><span>Make 50</span><span class="meta">Sample quiz</span></a></li>
+      <li><a class="quiz-link" href="bridge-10-quiz.html"><span>Bridge 10</span><span class="meta">Sample quiz</span></a></li>
+      <li><a class="quiz-link" href="bridge-10-dd-quiz.html"><span>Bridge 10 DD</span><span class="meta">Sample quiz</span></a></li>
+      <li><a class="quiz-link" href="addition-grandmaster-quiz.html"><span>Addition Grandmaster</span><span class="meta">Sample quiz</span></a></li>
+      <li><a class="quiz-link" href="multiply-2-5-quiz.html"><span>Multiply 2-5</span><span class="meta">Sample quiz</span></a></li>
+      <li><a class="quiz-link" href="multiply-6-8-quiz.html"><span>Multiply 6-8</span><span class="meta">Sample quiz</span></a></li>
+      <li><a class="quiz-link" href="multiply-9-12-quiz.html"><span>Multiply 9-12</span><span class="meta">Sample quiz</span></a></li>
+      <li><a class="quiz-link" href="multiply-grandmaster-quiz.html"><span>Multiply Grandmaster</span><span class="meta">Sample quiz</span></a></li>
+      <li><a class="quiz-link" href="times-2-quiz.html"><span>Times 2</span><span class="meta">Sample quiz</span></a></li>
+      <li><a class="quiz-link" href="times-3-quiz.html"><span>Times 3</span><span class="meta">Sample quiz</span></a></li>
+      <li><a class="quiz-link" href="times-4-quiz.html"><span>Times 4</span><span class="meta">Sample quiz</span></a></li>
+      <li><a class="quiz-link" href="times-5-quiz.html"><span>Times 5</span><span class="meta">Sample quiz</span></a></li>
+      <li><a class="quiz-link" href="times-6-quiz.html"><span>Times 6</span><span class="meta">Sample quiz</span></a></li>
+      <li><a class="quiz-link" href="times-7-quiz.html"><span>Times 7</span><span class="meta">Sample quiz</span></a></li>
+      <li><a class="quiz-link" href="times-8-quiz.html"><span>Times 8</span><span class="meta">Sample quiz</span></a></li>
+      <li><a class="quiz-link" href="times-9-quiz.html"><span>Times 9</span><span class="meta">Sample quiz</span></a></li>
+      <li><a class="quiz-link" href="times-10-quiz.html"><span>Times 10</span><span class="meta">Sample quiz</span></a></li>
+      <li><a class="quiz-link" href="times-11-quiz.html"><span>Times 11</span><span class="meta">Sample quiz</span></a></li>
+      <li><a class="quiz-link" href="times-12-quiz.html"><span>Times 12</span><span class="meta">Sample quiz</span></a></li>
     </ul>
   </main>
 </body>
