@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Doubles Quiz</title>
+  <style>
+    @page { size: letter; margin: 0; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f2f2f2; color: #000; font-family: Arial, Helvetica, sans-serif; }
+    .page { width: 8.5in; height: 11in; margin: 0 auto; padding: 0; background: #fff; break-after: page; page-break-after: always; position: relative; }
+    .page:last-child { break-after: auto; page-break-after: auto; }
+    h1 { position: absolute; top: 92px; left: 0; width: 100%; margin: 0; font-size: 27px; line-height: 1; font-weight: 400; text-align: center; }
+    .instructions { position: absolute; top: 139px; left: 96px; width: 720px; margin: 0; font-size: 15px; line-height: 1.2; font-weight: 400; }
+    .problems { position: absolute; top: 220px; left: 96px; display: grid; grid-template-rows: repeat(10, 68px); margin: 0; padding: 0; list-style: none; font-size: 21px; line-height: 1; font-weight: 400; }
+    .problem { min-width: 90px; }
+    @media screen { .page { margin: 24px auto; box-shadow: 0 0 0 1px #ddd, 0 12px 32px rgba(0, 0, 0, 0.12); } }
+    @media print { body { background: #fff; } .page { margin: 0; box-shadow: none; } }
+  </style>
+</head>
+<body>
+<script>
+const pages = [[2,5,9,3,7,10,4,8,6,2],[6,3,10,2,8,5,9,4,7,3],[4,8,2,6,10,3,7,5,9,4],[9,5,7,2,4,8,3,10,6,5],[3,10,6,4,9,2,8,7,5,6],[8,2,5,10,6,9,4,3,7,7],[7,4,9,5,3,6,10,2,8,8],[10,6,3,8,2,7,5,9,4,9],[5,9,4,7,8,3,2,6,10,10],[2,7,10,5,4,9,6,8,3,6]];
+document.write(pages.map((nums, i) => `<section class="page"><h1>Doubles</h1>${i === 0 ? '<p class="instructions">Instructions: Shout out the answer. &nbsp;Answer all the questions under 15 seconds and you will win a card!</p>' : ''}<ol class="problems" aria-label="Doubles problems page ${i + 1}">${nums.map(n => `<li class="problem">${n} + ${n}</li>`).join('')}</ol></section>`).join(''));
+</script>
+</body>
+</html>
