@@ -1,0 +1,592 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Place Value Quiz</title>
+  <style>
+    @page {
+      size: letter;
+      margin: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: #f2f2f2;
+      color: #000;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .page {
+      width: 8.5in;
+      height: 11in;
+      margin: 0 auto;
+      padding: 84px 96px;
+      background: #fff;
+      break-after: page;
+      page-break-after: always;
+    }
+
+    .page:last-child {
+      break-after: auto;
+      page-break-after: auto;
+    }
+
+    h1 {
+      margin: 0 0 24px;
+      font-size: 27px;
+      line-height: 1;
+      font-weight: 400;
+      text-align: center;
+    }
+
+    .instructions {
+      margin: 0 0 32px;
+      font-size: 15px;
+      line-height: 1.35;
+      font-weight: 400;
+    }
+
+    .quiz-section {
+      margin: 0 0 30px;
+      padding: 4px 0;
+    }
+
+    .quiz-section:last-child {
+      margin-bottom: 0;
+    }
+
+    h2 {
+      margin: 0 0 13px;
+      font-size: 18px;
+      line-height: 1.1;
+      font-weight: 700;
+    }
+
+    .problems {
+      display: grid;
+      gap: 12px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      font-size: 20px;
+      line-height: 1.25;
+      font-weight: 400;
+    }
+
+    .blank {
+      display: inline-block;
+      min-width: 140px;
+      border-bottom: 1px solid #000;
+      transform: translateY(-2px);
+    }
+
+    .blank.long {
+      min-width: 360px;
+    }
+
+    @media screen {
+      .page {
+        margin: 24px auto;
+        box-shadow: 0 0 0 1px #ddd, 0 12px 32px rgba(0, 0, 0, 0.12);
+      }
+    }
+
+    @media print {
+      body {
+        background: #fff;
+      }
+
+      .page {
+        margin: 0;
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <section class="page">
+    <h1>Place Value</h1>
+    <p class="instructions">Instructions: This is a non-timed quiz. If you answer all of the questions correctly, you will receive a master card.</p>
+
+    <section class="quiz-section" aria-labelledby="how-many-heading-1">
+      <h2 id="how-many-heading-1">How Many Tens/Hundreds/Thousands?</h2>
+      <ul class="problems">
+        <li>4,500 = <span class="blank" aria-hidden="true"></span> hundreds</li>
+        <li>8,300 = <span class="blank" aria-hidden="true"></span> tens</li>
+        <li>1,768,000 = <span class="blank" aria-hidden="true"></span> thousands</li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="unit-conversion-heading-1">
+      <h2 id="unit-conversion-heading-1">Unit Conversion</h2>
+      <ul class="problems">
+        <li>35 hundreds = <span class="blank" aria-hidden="true"></span></li>
+        <li>83 tens = <span class="blank" aria-hidden="true"></span></li>
+        <li>21 thousands = <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="digit-value-heading-1">
+      <h2 id="digit-value-heading-1">Value of a Digit</h2>
+      <ul class="problems">
+        <li>What is the value of the 7 in 73,412? <span class="blank" aria-hidden="true"></span></li>
+        <li>What is the value of the 5 in 15,908? <span class="blank" aria-hidden="true"></span></li>
+        <li>What is the value of the 9 in 14,902? <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="words-to-number-heading-1">
+      <h2 id="words-to-number-heading-1">Write a Number From Words</h2>
+      <ul class="problems">
+        <li>Four thousand fifty = <span class="blank" aria-hidden="true"></span></li>
+        <li>One million seventy thousand eight = <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="number-to-words-heading-1">
+      <h2 id="number-to-words-heading-1">Write Words From a Number</h2>
+      <ul class="problems">
+        <li>501,109 = <span class="blank long" aria-hidden="true"></span></li>
+        <li>40,800 = <span class="blank long" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+  </section>
+
+  <section class="page">
+    <h1>Place Value</h1>
+    <p class="instructions">Instructions: This is a non-timed quiz. If you answer all of the questions correctly, you will receive a master card.</p>
+
+    <section class="quiz-section" aria-labelledby="how-many-heading-2">
+      <h2 id="how-many-heading-2">How Many Tens/Hundreds/Thousands?</h2>
+      <ul class="problems">
+        <li>6,700 = <span class="blank" aria-hidden="true"></span> hundreds</li>
+        <li>9,240 = <span class="blank" aria-hidden="true"></span> tens</li>
+        <li>2,405,000 = <span class="blank" aria-hidden="true"></span> thousands</li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="unit-conversion-heading-2">
+      <h2 id="unit-conversion-heading-2">Unit Conversion</h2>
+      <ul class="problems">
+        <li>48 hundreds = <span class="blank" aria-hidden="true"></span></li>
+        <li>126 tens = <span class="blank" aria-hidden="true"></span></li>
+        <li>34 thousands = <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="digit-value-heading-2">
+      <h2 id="digit-value-heading-2">Value of a Digit</h2>
+      <ul class="problems">
+        <li>What is the value of the 8 in 82,406? <span class="blank" aria-hidden="true"></span></li>
+        <li>What is the value of the 3 in 603,291? <span class="blank" aria-hidden="true"></span></li>
+        <li>What is the value of the 6 in 47,650? <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="words-to-number-heading-2">
+      <h2 id="words-to-number-heading-2">Write a Number From Words</h2>
+      <ul class="problems">
+        <li>Six thousand two hundred five = <span class="blank" aria-hidden="true"></span></li>
+        <li>Three million eight thousand forty = <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="number-to-words-heading-2">
+      <h2 id="number-to-words-heading-2">Write Words From a Number</h2>
+      <ul class="problems">
+        <li>602,040 = <span class="blank long" aria-hidden="true"></span></li>
+        <li>90,007 = <span class="blank long" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+  </section>
+
+  <section class="page">
+    <h1>Place Value</h1>
+    <p class="instructions">Instructions: This is a non-timed quiz. If you answer all of the questions correctly, you will receive a master card.</p>
+
+    <section class="quiz-section" aria-labelledby="how-many-heading-3">
+      <h2 id="how-many-heading-3">How Many Tens/Hundreds/Thousands?</h2>
+      <ul class="problems">
+        <li>12,600 = <span class="blank" aria-hidden="true"></span> hundreds</li>
+        <li>4,070 = <span class="blank" aria-hidden="true"></span> tens</li>
+        <li>5,019,000 = <span class="blank" aria-hidden="true"></span> thousands</li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="unit-conversion-heading-3">
+      <h2 id="unit-conversion-heading-3">Unit Conversion</h2>
+      <ul class="problems">
+        <li>72 hundreds = <span class="blank" aria-hidden="true"></span></li>
+        <li>405 tens = <span class="blank" aria-hidden="true"></span></li>
+        <li>18 thousands = <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="digit-value-heading-3">
+      <h2 id="digit-value-heading-3">Value of a Digit</h2>
+      <ul class="problems">
+        <li>What is the value of the 4 in 94,381? <span class="blank" aria-hidden="true"></span></li>
+        <li>What is the value of the 2 in 120,596? <span class="blank" aria-hidden="true"></span></li>
+        <li>What is the value of the 8 in 6,804? <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="words-to-number-heading-3">
+      <h2 id="words-to-number-heading-3">Write a Number From Words</h2>
+      <ul class="problems">
+        <li>Seven thousand nine = <span class="blank" aria-hidden="true"></span></li>
+        <li>Two million five hundred six thousand thirty = <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="number-to-words-heading-3">
+      <h2 id="number-to-words-heading-3">Write Words From a Number</h2>
+      <ul class="problems">
+        <li>305,070 = <span class="blank long" aria-hidden="true"></span></li>
+        <li>800,004 = <span class="blank long" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+  </section>
+
+  <section class="page">
+    <h1>Place Value</h1>
+    <p class="instructions">Instructions: This is a non-timed quiz. If you answer all of the questions correctly, you will receive a master card.</p>
+
+    <section class="quiz-section" aria-labelledby="how-many-heading-4">
+      <h2 id="how-many-heading-4">How Many Tens/Hundreds/Thousands?</h2>
+      <ul class="problems">
+        <li>30,200 = <span class="blank" aria-hidden="true"></span> hundreds</li>
+        <li>56,100 = <span class="blank" aria-hidden="true"></span> tens</li>
+        <li>7,820,000 = <span class="blank" aria-hidden="true"></span> thousands</li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="unit-conversion-heading-4">
+      <h2 id="unit-conversion-heading-4">Unit Conversion</h2>
+      <ul class="problems">
+        <li>209 hundreds = <span class="blank" aria-hidden="true"></span></li>
+        <li>64 tens = <span class="blank" aria-hidden="true"></span></li>
+        <li>103 thousands = <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="digit-value-heading-4">
+      <h2 id="digit-value-heading-4">Value of a Digit</h2>
+      <ul class="problems">
+        <li>What is the value of the 6 in 608,214? <span class="blank" aria-hidden="true"></span></li>
+        <li>What is the value of the 7 in 25,709? <span class="blank" aria-hidden="true"></span></li>
+        <li>What is the value of the 1 in 431,672? <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="words-to-number-heading-4">
+      <h2 id="words-to-number-heading-4">Write a Number From Words</h2>
+      <ul class="problems">
+        <li>Nine thousand eighty = <span class="blank" aria-hidden="true"></span></li>
+        <li>Four million seventy thousand six = <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="number-to-words-heading-4">
+      <h2 id="number-to-words-heading-4">Write Words From a Number</h2>
+      <ul class="problems">
+        <li>1,020,500 = <span class="blank long" aria-hidden="true"></span></li>
+        <li>60,090 = <span class="blank long" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+  </section>
+
+  <section class="page">
+    <h1>Place Value</h1>
+    <p class="instructions">Instructions: This is a non-timed quiz. If you answer all of the questions correctly, you will receive a master card.</p>
+
+    <section class="quiz-section" aria-labelledby="how-many-heading-5">
+      <h2 id="how-many-heading-5">How Many Tens/Hundreds/Thousands?</h2>
+      <ul class="problems">
+        <li>45,900 = <span class="blank" aria-hidden="true"></span> hundreds</li>
+        <li>3,580 = <span class="blank" aria-hidden="true"></span> tens</li>
+        <li>9,003,000 = <span class="blank" aria-hidden="true"></span> thousands</li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="unit-conversion-heading-5">
+      <h2 id="unit-conversion-heading-5">Unit Conversion</h2>
+      <ul class="problems">
+        <li>136 hundreds = <span class="blank" aria-hidden="true"></span></li>
+        <li>790 tens = <span class="blank" aria-hidden="true"></span></li>
+        <li>56 thousands = <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="digit-value-heading-5">
+      <h2 id="digit-value-heading-5">Value of a Digit</h2>
+      <ul class="problems">
+        <li>What is the value of the 9 in 19,406? <span class="blank" aria-hidden="true"></span></li>
+        <li>What is the value of the 4 in 840,172? <span class="blank" aria-hidden="true"></span></li>
+        <li>What is the value of the 3 in 705,038? <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="words-to-number-heading-5">
+      <h2 id="words-to-number-heading-5">Write a Number From Words</h2>
+      <ul class="problems">
+        <li>Twenty thousand six hundred four = <span class="blank" aria-hidden="true"></span></li>
+        <li>Eight million nine hundred thousand ten = <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="number-to-words-heading-5">
+      <h2 id="number-to-words-heading-5">Write Words From a Number</h2>
+      <ul class="problems">
+        <li>720,003 = <span class="blank long" aria-hidden="true"></span></li>
+        <li>4,005,060 = <span class="blank long" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+  </section>
+
+  <section class="page">
+    <h1>Place Value</h1>
+    <p class="instructions">Instructions: This is a non-timed quiz. If you answer all of the questions correctly, you will receive a master card.</p>
+
+    <section class="quiz-section" aria-labelledby="how-many-heading-6">
+      <h2 id="how-many-heading-6">How Many Tens/Hundreds/Thousands?</h2>
+      <ul class="problems">
+        <li>80,400 = <span class="blank" aria-hidden="true"></span> hundreds</li>
+        <li>12,090 = <span class="blank" aria-hidden="true"></span> tens</li>
+        <li>3,610,000 = <span class="blank" aria-hidden="true"></span> thousands</li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="unit-conversion-heading-6">
+      <h2 id="unit-conversion-heading-6">Unit Conversion</h2>
+      <ul class="problems">
+        <li>504 hundreds = <span class="blank" aria-hidden="true"></span></li>
+        <li>918 tens = <span class="blank" aria-hidden="true"></span></li>
+        <li>72 thousands = <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="digit-value-heading-6">
+      <h2 id="digit-value-heading-6">Value of a Digit</h2>
+      <ul class="problems">
+        <li>What is the value of the 5 in 512,780? <span class="blank" aria-hidden="true"></span></li>
+        <li>What is the value of the 8 in 43,809? <span class="blank" aria-hidden="true"></span></li>
+        <li>What is the value of the 2 in 970,625? <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="words-to-number-heading-6">
+      <h2 id="words-to-number-heading-6">Write a Number From Words</h2>
+      <ul class="problems">
+        <li>Thirty thousand seven = <span class="blank" aria-hidden="true"></span></li>
+        <li>Six million four thousand two hundred = <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="number-to-words-heading-6">
+      <h2 id="number-to-words-heading-6">Write Words From a Number</h2>
+      <ul class="problems">
+        <li>508,020 = <span class="blank long" aria-hidden="true"></span></li>
+        <li>7,030,006 = <span class="blank long" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+  </section>
+
+  <section class="page">
+    <h1>Place Value</h1>
+    <p class="instructions">Instructions: This is a non-timed quiz. If you answer all of the questions correctly, you will receive a master card.</p>
+
+    <section class="quiz-section" aria-labelledby="how-many-heading-7">
+      <h2 id="how-many-heading-7">How Many Tens/Hundreds/Thousands?</h2>
+      <ul class="problems">
+        <li>7,200 = <span class="blank" aria-hidden="true"></span> hundreds</li>
+        <li>65,430 = <span class="blank" aria-hidden="true"></span> tens</li>
+        <li>8,074,000 = <span class="blank" aria-hidden="true"></span> thousands</li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="unit-conversion-heading-7">
+      <h2 id="unit-conversion-heading-7">Unit Conversion</h2>
+      <ul class="problems">
+        <li>91 hundreds = <span class="blank" aria-hidden="true"></span></li>
+        <li>207 tens = <span class="blank" aria-hidden="true"></span></li>
+        <li>145 thousands = <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="digit-value-heading-7">
+      <h2 id="digit-value-heading-7">Value of a Digit</h2>
+      <ul class="problems">
+        <li>What is the value of the 2 in 62,184? <span class="blank" aria-hidden="true"></span></li>
+        <li>What is the value of the 7 in 780,943? <span class="blank" aria-hidden="true"></span></li>
+        <li>What is the value of the 4 in 305,471? <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="words-to-number-heading-7">
+      <h2 id="words-to-number-heading-7">Write a Number From Words</h2>
+      <ul class="problems">
+        <li>Fifty thousand ninety = <span class="blank" aria-hidden="true"></span></li>
+        <li>One million six hundred thousand five = <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="number-to-words-heading-7">
+      <h2 id="number-to-words-heading-7">Write Words From a Number</h2>
+      <ul class="problems">
+        <li>430,080 = <span class="blank long" aria-hidden="true"></span></li>
+        <li>2,700,005 = <span class="blank long" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+  </section>
+
+  <section class="page">
+    <h1>Place Value</h1>
+    <p class="instructions">Instructions: This is a non-timed quiz. If you answer all of the questions correctly, you will receive a master card.</p>
+
+    <section class="quiz-section" aria-labelledby="how-many-heading-8">
+      <h2 id="how-many-heading-8">How Many Tens/Hundreds/Thousands?</h2>
+      <ul class="problems">
+        <li>93,500 = <span class="blank" aria-hidden="true"></span> hundreds</li>
+        <li>2,760 = <span class="blank" aria-hidden="true"></span> tens</li>
+        <li>4,908,000 = <span class="blank" aria-hidden="true"></span> thousands</li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="unit-conversion-heading-8">
+      <h2 id="unit-conversion-heading-8">Unit Conversion</h2>
+      <ul class="problems">
+        <li>620 hundreds = <span class="blank" aria-hidden="true"></span></li>
+        <li>45 tens = <span class="blank" aria-hidden="true"></span></li>
+        <li>208 thousands = <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="digit-value-heading-8">
+      <h2 id="digit-value-heading-8">Value of a Digit</h2>
+      <ul class="problems">
+        <li>What is the value of the 3 in 138,502? <span class="blank" aria-hidden="true"></span></li>
+        <li>What is the value of the 9 in 409,617? <span class="blank" aria-hidden="true"></span></li>
+        <li>What is the value of the 6 in 52,760? <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="words-to-number-heading-8">
+      <h2 id="words-to-number-heading-8">Write a Number From Words</h2>
+      <ul class="problems">
+        <li>Eighty thousand three hundred two = <span class="blank" aria-hidden="true"></span></li>
+        <li>Five million thirty thousand nine = <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="number-to-words-heading-8">
+      <h2 id="number-to-words-heading-8">Write Words From a Number</h2>
+      <ul class="problems">
+        <li>904,010 = <span class="blank long" aria-hidden="true"></span></li>
+        <li>6,080,300 = <span class="blank long" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+  </section>
+
+  <section class="page">
+    <h1>Place Value</h1>
+    <p class="instructions">Instructions: This is a non-timed quiz. If you answer all of the questions correctly, you will receive a master card.</p>
+
+    <section class="quiz-section" aria-labelledby="how-many-heading-9">
+      <h2 id="how-many-heading-9">How Many Tens/Hundreds/Thousands?</h2>
+      <ul class="problems">
+        <li>15,800 = <span class="blank" aria-hidden="true"></span> hundreds</li>
+        <li>70,250 = <span class="blank" aria-hidden="true"></span> tens</li>
+        <li>6,300,000 = <span class="blank" aria-hidden="true"></span> thousands</li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="unit-conversion-heading-9">
+      <h2 id="unit-conversion-heading-9">Unit Conversion</h2>
+      <ul class="problems">
+        <li>87 hundreds = <span class="blank" aria-hidden="true"></span></li>
+        <li>1,004 tens = <span class="blank" aria-hidden="true"></span></li>
+        <li>39 thousands = <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="digit-value-heading-9">
+      <h2 id="digit-value-heading-9">Value of a Digit</h2>
+      <ul class="problems">
+        <li>What is the value of the 1 in 1,405,208? <span class="blank" aria-hidden="true"></span></li>
+        <li>What is the value of the 5 in 250,016? <span class="blank" aria-hidden="true"></span></li>
+        <li>What is the value of the 8 in 34,819? <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="words-to-number-heading-9">
+      <h2 id="words-to-number-heading-9">Write a Number From Words</h2>
+      <ul class="problems">
+        <li>One hundred thousand eight = <span class="blank" aria-hidden="true"></span></li>
+        <li>Nine million seven thousand sixty = <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="number-to-words-heading-9">
+      <h2 id="number-to-words-heading-9">Write Words From a Number</h2>
+      <ul class="problems">
+        <li>100,407 = <span class="blank long" aria-hidden="true"></span></li>
+        <li>8,009,050 = <span class="blank long" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+  </section>
+
+  <section class="page">
+    <h1>Place Value</h1>
+    <p class="instructions">Instructions: This is a non-timed quiz. If you answer all of the questions correctly, you will receive a master card.</p>
+
+    <section class="quiz-section" aria-labelledby="how-many-heading-10">
+      <h2 id="how-many-heading-10">How Many Tens/Hundreds/Thousands?</h2>
+      <ul class="problems">
+        <li>27,300 = <span class="blank" aria-hidden="true"></span> hundreds</li>
+        <li>5,490 = <span class="blank" aria-hidden="true"></span> tens</li>
+        <li>10,065,000 = <span class="blank" aria-hidden="true"></span> thousands</li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="unit-conversion-heading-10">
+      <h2 id="unit-conversion-heading-10">Unit Conversion</h2>
+      <ul class="problems">
+        <li>315 hundreds = <span class="blank" aria-hidden="true"></span></li>
+        <li>608 tens = <span class="blank" aria-hidden="true"></span></li>
+        <li>91 thousands = <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="digit-value-heading-10">
+      <h2 id="digit-value-heading-10">Value of a Digit</h2>
+      <ul class="problems">
+        <li>What is the value of the 7 in 718,063? <span class="blank" aria-hidden="true"></span></li>
+        <li>What is the value of the 4 in 64,205? <span class="blank" aria-hidden="true"></span></li>
+        <li>What is the value of the 2 in 902,451? <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="words-to-number-heading-10">
+      <h2 id="words-to-number-heading-10">Write a Number From Words</h2>
+      <ul class="problems">
+        <li>Two hundred thousand forty = <span class="blank" aria-hidden="true"></span></li>
+        <li>Seven million twenty thousand four hundred = <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="number-to-words-heading-10">
+      <h2 id="number-to-words-heading-10">Write Words From a Number</h2>
+      <ul class="problems">
+        <li>205,600 = <span class="blank long" aria-hidden="true"></span></li>
+        <li>9,040,002 = <span class="blank long" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+  </section>
+</body>
+</html>
