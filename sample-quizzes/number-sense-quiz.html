@@ -1,0 +1,632 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Number Sense Quiz</title>
+  <style>
+    @page {
+      size: letter;
+      margin: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: #f2f2f2;
+      color: #000;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .page {
+      width: 8.5in;
+      height: 11in;
+      margin: 0 auto;
+      padding: 84px 96px;
+      background: #fff;
+      break-after: page;
+      page-break-after: always;
+    }
+
+    .page:last-child {
+      break-after: auto;
+      page-break-after: auto;
+    }
+
+    h1 {
+      margin: 0 0 24px;
+      font-size: 27px;
+      line-height: 1;
+      font-weight: 400;
+      text-align: center;
+    }
+
+    .instructions {
+      margin: 0 0 32px;
+      font-size: 15px;
+      line-height: 1.35;
+      font-weight: 400;
+    }
+
+    .quiz-section {
+      margin: 0 0 25px;
+      padding: 3px 0;
+    }
+
+    .quiz-section:last-child {
+      margin-bottom: 0;
+    }
+
+    h2 {
+      margin: 0 0 11px;
+      font-size: 18px;
+      line-height: 1.1;
+      font-weight: 700;
+    }
+
+    .problems {
+      display: grid;
+      gap: 11px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      font-size: 20px;
+      line-height: 1.25;
+      font-weight: 400;
+    }
+
+    .blank {
+      display: inline-block;
+      min-width: 140px;
+      border-bottom: 1px solid #000;
+      transform: translateY(-2px);
+    }
+
+    .blank.long {
+      min-width: 220px;
+    }
+
+    @media screen {
+      .page {
+        margin: 24px auto;
+        box-shadow: 0 0 0 1px #ddd, 0 12px 32px rgba(0, 0, 0, 0.12);
+      }
+    }
+
+    @media print {
+      body {
+        background: #fff;
+      }
+
+      .page {
+        margin: 0;
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <section class="page">
+    <h1>Number Sense</h1>
+    <p class="instructions">Instructions: This is a non-timed quiz. If you answer all of the questions correctly, you will receive a master card.</p>
+
+    <section class="quiz-section" aria-labelledby="scaling-numbers-heading">
+      <h2 id="scaling-numbers-heading">Scaling Numbers</h2>
+      <ul class="problems">
+        <li>Half of 100,000 = <span class="blank" aria-hidden="true"></span></li>
+        <li>Double 2,500 = <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="benchmark-numbers-heading">
+      <h2 id="benchmark-numbers-heading">Benchmark Numbers</h2>
+      <ul class="problems">
+        <li>999 + 1 = <span class="blank" aria-hidden="true"></span></li>
+        <li>10,000 - 1 = <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="comparing-numbers-heading">
+      <h2 id="comparing-numbers-heading">Comparing Numbers</h2>
+      <ul class="problems">
+        <li>Which is bigger: 99,999 or 100,001? <span class="blank long" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="flexible-thinking-heading">
+      <h2 id="flexible-thinking-heading">Flexible Thinking</h2>
+      <ul class="problems">
+        <li>What is 500 less than 10,000? <span class="blank" aria-hidden="true"></span></li>
+        <li>What is half of 8,300? <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="estimation-rounding-heading">
+      <h2 id="estimation-rounding-heading">Estimation &amp; Rounding</h2>
+      <ul class="problems">
+        <li>398 + 201 is closest to 500, 600, or 700? <span class="blank" aria-hidden="true"></span></li>
+        <li>64,281 rounded to the nearest thousand is <span class="blank" aria-hidden="true"></span>.</li>
+        <li>40,265 rounded to the nearest hundred is <span class="blank" aria-hidden="true"></span>.</li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="number-line-sense-heading">
+      <h2 id="number-line-sense-heading">Number Line Sense</h2>
+      <ul class="problems">
+        <li>Which is closer to 400: 398 or 412? <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+  </section>
+
+  <section class="page">
+    <h1>Number Sense</h1>
+    <p class="instructions">Instructions: This is a non-timed quiz. If you answer all of the questions correctly, you will receive a master card.</p>
+
+    <section class="quiz-section" aria-labelledby="scaling-numbers-heading-2">
+      <h2 id="scaling-numbers-heading-2">Scaling Numbers</h2>
+      <ul class="problems">
+        <li>Half of 60,000 = <span class="blank" aria-hidden="true"></span></li>
+        <li>Double 4,200 = <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="benchmark-numbers-heading-2">
+      <h2 id="benchmark-numbers-heading-2">Benchmark Numbers</h2>
+      <ul class="problems">
+        <li>4,999 + 1 = <span class="blank" aria-hidden="true"></span></li>
+        <li>50,000 - 1 = <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="comparing-numbers-heading-2">
+      <h2 id="comparing-numbers-heading-2">Comparing Numbers</h2>
+      <ul class="problems">
+        <li>Which is bigger: 48,905 or 49,005? <span class="blank long" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="flexible-thinking-heading-2">
+      <h2 id="flexible-thinking-heading-2">Flexible Thinking</h2>
+      <ul class="problems">
+        <li>What is 300 less than 7,000? <span class="blank" aria-hidden="true"></span></li>
+        <li>What is half of 6,400? <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="estimation-rounding-heading-2">
+      <h2 id="estimation-rounding-heading-2">Estimation &amp; Rounding</h2>
+      <ul class="problems">
+        <li>704 + 289 is closest to 900, 1,000, or 1,100? <span class="blank" aria-hidden="true"></span></li>
+        <li>37,842 rounded to the nearest thousand is <span class="blank" aria-hidden="true"></span>.</li>
+        <li>18,749 rounded to the nearest hundred is <span class="blank" aria-hidden="true"></span>.</li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="number-line-sense-heading-2">
+      <h2 id="number-line-sense-heading-2">Number Line Sense</h2>
+      <ul class="problems">
+        <li>Which is closer to 1,000: 982 or 1,025? <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+  </section>
+
+  <section class="page">
+    <h1>Number Sense</h1>
+    <p class="instructions">Instructions: This is a non-timed quiz. If you answer all of the questions correctly, you will receive a master card.</p>
+
+    <section class="quiz-section" aria-labelledby="scaling-numbers-heading-3">
+      <h2 id="scaling-numbers-heading-3">Scaling Numbers</h2>
+      <ul class="problems">
+        <li>Half of 8,000 = <span class="blank" aria-hidden="true"></span></li>
+        <li>Double 75,000 = <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="benchmark-numbers-heading-3">
+      <h2 id="benchmark-numbers-heading-3">Benchmark Numbers</h2>
+      <ul class="problems">
+        <li>19,999 + 1 = <span class="blank" aria-hidden="true"></span></li>
+        <li>1,000 - 1 = <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="comparing-numbers-heading-3">
+      <h2 id="comparing-numbers-heading-3">Comparing Numbers</h2>
+      <ul class="problems">
+        <li>Which is bigger: 305,090 or 305,900? <span class="blank long" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="flexible-thinking-heading-3">
+      <h2 id="flexible-thinking-heading-3">Flexible Thinking</h2>
+      <ul class="problems">
+        <li>What is 700 less than 20,000? <span class="blank" aria-hidden="true"></span></li>
+        <li>What is half of 9,600? <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="estimation-rounding-heading-3">
+      <h2 id="estimation-rounding-heading-3">Estimation &amp; Rounding</h2>
+      <ul class="problems">
+        <li>593 + 212 is closest to 700, 800, or 900? <span class="blank" aria-hidden="true"></span></li>
+        <li>92,418 rounded to the nearest thousand is <span class="blank" aria-hidden="true"></span>.</li>
+        <li>25,561 rounded to the nearest hundred is <span class="blank" aria-hidden="true"></span>.</li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="number-line-sense-heading-3">
+      <h2 id="number-line-sense-heading-3">Number Line Sense</h2>
+      <ul class="problems">
+        <li>Which is closer to 500: 476 or 529? <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+  </section>
+
+  <section class="page">
+    <h1>Number Sense</h1>
+    <p class="instructions">Instructions: This is a non-timed quiz. If you answer all of the questions correctly, you will receive a master card.</p>
+
+    <section class="quiz-section" aria-labelledby="scaling-numbers-heading-4">
+      <h2 id="scaling-numbers-heading-4">Scaling Numbers</h2>
+      <ul class="problems">
+        <li>Half of 250,000 = <span class="blank" aria-hidden="true"></span></li>
+        <li>Double 3,750 = <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="benchmark-numbers-heading-4">
+      <h2 id="benchmark-numbers-heading-4">Benchmark Numbers</h2>
+      <ul class="problems">
+        <li>9,999 + 1 = <span class="blank" aria-hidden="true"></span></li>
+        <li>100,000 - 1 = <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="comparing-numbers-heading-4">
+      <h2 id="comparing-numbers-heading-4">Comparing Numbers</h2>
+      <ul class="problems">
+        <li>Which is bigger: 700,010 or 699,999? <span class="blank long" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="flexible-thinking-heading-4">
+      <h2 id="flexible-thinking-heading-4">Flexible Thinking</h2>
+      <ul class="problems">
+        <li>What is 2,000 less than 50,000? <span class="blank" aria-hidden="true"></span></li>
+        <li>What is half of 7,500? <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="estimation-rounding-heading-4">
+      <h2 id="estimation-rounding-heading-4">Estimation &amp; Rounding</h2>
+      <ul class="problems">
+        <li>1,980 + 2,020 is closest to 3,000, 4,000, or 5,000? <span class="blank" aria-hidden="true"></span></li>
+        <li>16,509 rounded to the nearest thousand is <span class="blank" aria-hidden="true"></span>.</li>
+        <li>73,251 rounded to the nearest hundred is <span class="blank" aria-hidden="true"></span>.</li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="number-line-sense-heading-4">
+      <h2 id="number-line-sense-heading-4">Number Line Sense</h2>
+      <ul class="problems">
+        <li>Which is closer to 2,000: 1,940 or 2,075? <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+  </section>
+
+  <section class="page">
+    <h1>Number Sense</h1>
+    <p class="instructions">Instructions: This is a non-timed quiz. If you answer all of the questions correctly, you will receive a master card.</p>
+
+    <section class="quiz-section" aria-labelledby="scaling-numbers-heading-5">
+      <h2 id="scaling-numbers-heading-5">Scaling Numbers</h2>
+      <ul class="problems">
+        <li>Half of 42,000 = <span class="blank" aria-hidden="true"></span></li>
+        <li>Double 8,500 = <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="benchmark-numbers-heading-5">
+      <h2 id="benchmark-numbers-heading-5">Benchmark Numbers</h2>
+      <ul class="problems">
+        <li>29,999 + 1 = <span class="blank" aria-hidden="true"></span></li>
+        <li>80,000 - 1 = <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="comparing-numbers-heading-5">
+      <h2 id="comparing-numbers-heading-5">Comparing Numbers</h2>
+      <ul class="problems">
+        <li>Which is bigger: 81,090 or 81,009? <span class="blank long" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="flexible-thinking-heading-5">
+      <h2 id="flexible-thinking-heading-5">Flexible Thinking</h2>
+      <ul class="problems">
+        <li>What is 900 less than 12,000? <span class="blank" aria-hidden="true"></span></li>
+        <li>What is half of 5,400? <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="estimation-rounding-heading-5">
+      <h2 id="estimation-rounding-heading-5">Estimation &amp; Rounding</h2>
+      <ul class="problems">
+        <li>421 + 578 is closest to 900, 1,000, or 1,100? <span class="blank" aria-hidden="true"></span></li>
+        <li>45,650 rounded to the nearest thousand is <span class="blank" aria-hidden="true"></span>.</li>
+        <li>90,049 rounded to the nearest hundred is <span class="blank" aria-hidden="true"></span>.</li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="number-line-sense-heading-5">
+      <h2 id="number-line-sense-heading-5">Number Line Sense</h2>
+      <ul class="problems">
+        <li>Which is closer to 10,000: 9,860 or 10,110? <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+  </section>
+
+  <section class="page">
+    <h1>Number Sense</h1>
+    <p class="instructions">Instructions: This is a non-timed quiz. If you answer all of the questions correctly, you will receive a master card.</p>
+
+    <section class="quiz-section" aria-labelledby="scaling-numbers-heading-6">
+      <h2 id="scaling-numbers-heading-6">Scaling Numbers</h2>
+      <ul class="problems">
+        <li>Half of 900,000 = <span class="blank" aria-hidden="true"></span></li>
+        <li>Double 1,250 = <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="benchmark-numbers-heading-6">
+      <h2 id="benchmark-numbers-heading-6">Benchmark Numbers</h2>
+      <ul class="problems">
+        <li>999,999 + 1 = <span class="blank" aria-hidden="true"></span></li>
+        <li>30,000 - 1 = <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="comparing-numbers-heading-6">
+      <h2 id="comparing-numbers-heading-6">Comparing Numbers</h2>
+      <ul class="problems">
+        <li>Which is bigger: 540,210 or 540,120? <span class="blank long" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="flexible-thinking-heading-6">
+      <h2 id="flexible-thinking-heading-6">Flexible Thinking</h2>
+      <ul class="problems">
+        <li>What is 5,000 less than 100,000? <span class="blank" aria-hidden="true"></span></li>
+        <li>What is half of 12,800? <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="estimation-rounding-heading-6">
+      <h2 id="estimation-rounding-heading-6">Estimation &amp; Rounding</h2>
+      <ul class="problems">
+        <li>2,499 + 2,503 is closest to 4,000, 5,000, or 6,000? <span class="blank" aria-hidden="true"></span></li>
+        <li>123,456 rounded to the nearest thousand is <span class="blank" aria-hidden="true"></span>.</li>
+        <li>67,890 rounded to the nearest hundred is <span class="blank" aria-hidden="true"></span>.</li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="number-line-sense-heading-6">
+      <h2 id="number-line-sense-heading-6">Number Line Sense</h2>
+      <ul class="problems">
+        <li>Which is closer to 50,000: 49,780 or 50,350? <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+  </section>
+
+  <section class="page">
+    <h1>Number Sense</h1>
+    <p class="instructions">Instructions: This is a non-timed quiz. If you answer all of the questions correctly, you will receive a master card.</p>
+
+    <section class="quiz-section" aria-labelledby="scaling-numbers-heading-7">
+      <h2 id="scaling-numbers-heading-7">Scaling Numbers</h2>
+      <ul class="problems">
+        <li>Half of 32,000 = <span class="blank" aria-hidden="true"></span></li>
+        <li>Double 12,500 = <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="benchmark-numbers-heading-7">
+      <h2 id="benchmark-numbers-heading-7">Benchmark Numbers</h2>
+      <ul class="problems">
+        <li>199,999 + 1 = <span class="blank" aria-hidden="true"></span></li>
+        <li>500,000 - 1 = <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="comparing-numbers-heading-7">
+      <h2 id="comparing-numbers-heading-7">Comparing Numbers</h2>
+      <ul class="problems">
+        <li>Which is bigger: 1,009,000 or 1,090,000? <span class="blank long" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="flexible-thinking-heading-7">
+      <h2 id="flexible-thinking-heading-7">Flexible Thinking</h2>
+      <ul class="problems">
+        <li>What is 1,500 less than 25,000? <span class="blank" aria-hidden="true"></span></li>
+        <li>What is half of 15,000? <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="estimation-rounding-heading-7">
+      <h2 id="estimation-rounding-heading-7">Estimation &amp; Rounding</h2>
+      <ul class="problems">
+        <li>748 + 248 is closest to 900, 1,000, or 1,100? <span class="blank" aria-hidden="true"></span></li>
+        <li>58,499 rounded to the nearest thousand is <span class="blank" aria-hidden="true"></span>.</li>
+        <li>31,550 rounded to the nearest hundred is <span class="blank" aria-hidden="true"></span>.</li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="number-line-sense-heading-7">
+      <h2 id="number-line-sense-heading-7">Number Line Sense</h2>
+      <ul class="problems">
+        <li>Which is closer to 5,000: 4,940 or 5,080? <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+  </section>
+
+  <section class="page">
+    <h1>Number Sense</h1>
+    <p class="instructions">Instructions: This is a non-timed quiz. If you answer all of the questions correctly, you will receive a master card.</p>
+
+    <section class="quiz-section" aria-labelledby="scaling-numbers-heading-8">
+      <h2 id="scaling-numbers-heading-8">Scaling Numbers</h2>
+      <ul class="problems">
+        <li>Half of 14,000 = <span class="blank" aria-hidden="true"></span></li>
+        <li>Double 6,250 = <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="benchmark-numbers-heading-8">
+      <h2 id="benchmark-numbers-heading-8">Benchmark Numbers</h2>
+      <ul class="problems">
+        <li>39,999 + 1 = <span class="blank" aria-hidden="true"></span></li>
+        <li>75,000 - 1 = <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="comparing-numbers-heading-8">
+      <h2 id="comparing-numbers-heading-8">Comparing Numbers</h2>
+      <ul class="problems">
+        <li>Which is bigger: 65,432 or 65,423? <span class="blank long" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="flexible-thinking-heading-8">
+      <h2 id="flexible-thinking-heading-8">Flexible Thinking</h2>
+      <ul class="problems">
+        <li>What is 250 less than 6,000? <span class="blank" aria-hidden="true"></span></li>
+        <li>What is half of 18,600? <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="estimation-rounding-heading-8">
+      <h2 id="estimation-rounding-heading-8">Estimation &amp; Rounding</h2>
+      <ul class="problems">
+        <li>1,198 + 806 is closest to 1,000, 2,000, or 3,000? <span class="blank" aria-hidden="true"></span></li>
+        <li>86,750 rounded to the nearest thousand is <span class="blank" aria-hidden="true"></span>.</li>
+        <li>54,249 rounded to the nearest hundred is <span class="blank" aria-hidden="true"></span>.</li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="number-line-sense-heading-8">
+      <h2 id="number-line-sense-heading-8">Number Line Sense</h2>
+      <ul class="problems">
+        <li>Which is closer to 20,000: 19,875 or 20,210? <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+  </section>
+
+  <section class="page">
+    <h1>Number Sense</h1>
+    <p class="instructions">Instructions: This is a non-timed quiz. If you answer all of the questions correctly, you will receive a master card.</p>
+
+    <section class="quiz-section" aria-labelledby="scaling-numbers-heading-9">
+      <h2 id="scaling-numbers-heading-9">Scaling Numbers</h2>
+      <ul class="problems">
+        <li>Half of 120,000 = <span class="blank" aria-hidden="true"></span></li>
+        <li>Double 9,900 = <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="benchmark-numbers-heading-9">
+      <h2 id="benchmark-numbers-heading-9">Benchmark Numbers</h2>
+      <ul class="problems">
+        <li>79,999 + 1 = <span class="blank" aria-hidden="true"></span></li>
+        <li>250,000 - 1 = <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="comparing-numbers-heading-9">
+      <h2 id="comparing-numbers-heading-9">Comparing Numbers</h2>
+      <ul class="problems">
+        <li>Which is bigger: 400,004 or 404,000? <span class="blank long" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="flexible-thinking-heading-9">
+      <h2 id="flexible-thinking-heading-9">Flexible Thinking</h2>
+      <ul class="problems">
+        <li>What is 4,000 less than 60,000? <span class="blank" aria-hidden="true"></span></li>
+        <li>What is half of 22,200? <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="estimation-rounding-heading-9">
+      <h2 id="estimation-rounding-heading-9">Estimation &amp; Rounding</h2>
+      <ul class="problems">
+        <li>3,601 + 1,489 is closest to 4,000, 5,000, or 6,000? <span class="blank" aria-hidden="true"></span></li>
+        <li>205,621 rounded to the nearest thousand is <span class="blank" aria-hidden="true"></span>.</li>
+        <li>19,951 rounded to the nearest hundred is <span class="blank" aria-hidden="true"></span>.</li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="number-line-sense-heading-9">
+      <h2 id="number-line-sense-heading-9">Number Line Sense</h2>
+      <ul class="problems">
+        <li>Which is closer to 100,000: 99,910 or 100,175? <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+  </section>
+
+  <section class="page">
+    <h1>Number Sense</h1>
+    <p class="instructions">Instructions: This is a non-timed quiz. If you answer all of the questions correctly, you will receive a master card.</p>
+
+    <section class="quiz-section" aria-labelledby="scaling-numbers-heading-10">
+      <h2 id="scaling-numbers-heading-10">Scaling Numbers</h2>
+      <ul class="problems">
+        <li>Half of 1,000,000 = <span class="blank" aria-hidden="true"></span></li>
+        <li>Double 45,000 = <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="benchmark-numbers-heading-10">
+      <h2 id="benchmark-numbers-heading-10">Benchmark Numbers</h2>
+      <ul class="problems">
+        <li>499,999 + 1 = <span class="blank" aria-hidden="true"></span></li>
+        <li>1,000,000 - 1 = <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="comparing-numbers-heading-10">
+      <h2 id="comparing-numbers-heading-10">Comparing Numbers</h2>
+      <ul class="problems">
+        <li>Which is bigger: 909,090 or 990,009? <span class="blank long" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="flexible-thinking-heading-10">
+      <h2 id="flexible-thinking-heading-10">Flexible Thinking</h2>
+      <ul class="problems">
+        <li>What is 10,000 less than 250,000? <span class="blank" aria-hidden="true"></span></li>
+        <li>What is half of 36,000? <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="estimation-rounding-heading-10">
+      <h2 id="estimation-rounding-heading-10">Estimation &amp; Rounding</h2>
+      <ul class="problems">
+        <li>6,420 + 3,610 is closest to 9,000, 10,000, or 11,000? <span class="blank" aria-hidden="true"></span></li>
+        <li>789,500 rounded to the nearest thousand is <span class="blank" aria-hidden="true"></span>.</li>
+        <li>125,449 rounded to the nearest hundred is <span class="blank" aria-hidden="true"></span>.</li>
+      </ul>
+    </section>
+
+    <section class="quiz-section" aria-labelledby="number-line-sense-heading-10">
+      <h2 id="number-line-sense-heading-10">Number Line Sense</h2>
+      <ul class="problems">
+        <li>Which is closer to 1,000,000: 999,700 or 1,000,450? <span class="blank" aria-hidden="true"></span></li>
+      </ul>
+    </section>
+  </section>
+</body>
+</html>
